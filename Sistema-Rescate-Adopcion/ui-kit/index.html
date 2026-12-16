@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Kit - Rescate Animal</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <main class="demo-container">
+
+        <header class="demo-header">
+            <h1>Design System - Rescate Animal</h1>
+            <p>Biblioteca de componentes de interfaz de usuario</p>
+        </header>
+
+        <!-- Botones -->
+        <section class="demo-section">
+            <h2>1. Botones</h2>
+
+            <button type="button" class="btn btn-primario">
+                Registrar rescate
+            </button>
+
+            <button type="button" class="btn btn-secundario">
+                Cancelar
+            </button>
+
+            <button type="button" class="btn btn-peligro">
+                Eliminar registro
+            </button>
+        </section>
+
+        <!-- Formularios -->
+        <section class="demo-section">
+            <h2>2. Formularios</h2>
+
+            <div class="form-group">
+                <label for="nombre" class="form-label">
+                    Nombre del animal
+                </label>
+                <input
+                    type="text"
+                    id="nombre"
+                    class="form-control"
+                    placeholder="Ej. Max"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="especie" class="form-label">
+                    Especie
+                </label>
+                <select id="especie" class="form-control">
+                    <option value="">Seleccione una especie</option>
+                    <option value="perro">Perro</option>
+                    <option value="gato">Gato</option>
+                    <option value="fauna">Fauna silvestre</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- Tarjetas -->
+        <section class="demo-section">
+            <h2>3. Tarjetas de animales</h2>
+
+            <div class="card-grid">
+
+                <article class="card">
+                    <h3 class="card-title">Max</h3>
+                    <p class="card-text">
+                        Especie: Perro
+                    </p>
+                    <p class="card-text">
+                        Animal encontrado y registrado
+                        para recibir atención veterinaria.
+                    </p>
+                    <span class="badge badge-alta">
+                        Urgencia alta
+                    </span>
+                    <span class="badge badge-rescatado">
+                        Rescatado
+                    </span>
+                </article>
+
+                <article class="card">
+                    <h3 class="card-title">Luna</h3>
+                    <p class="card-text">
+                        Especie: Gato
+                    </p>
+                    <p class="card-text">
+                        Animal que se encuentra
+                        bajo atención veterinaria.
+                    </p>
+                    <span class="badge badge-media">
+                        Urgencia media
+                    </span>
+                    <span class="badge badge-tratamiento">
+                        En tratamiento
+                    </span>
+                </article>
+
+                <article class="card">
+                    <h3 class="card-title">Toby</h3>
+                    <p class="card-text">
+                        Especie: Perro
+                    </p>
+                    <p class="card-text">
+                        Animal recuperado y disponible
+                        para encontrar un hogar.
+                    </p>
+                    <span class="badge badge-baja">
+                        Urgencia baja
+                    </span>
+                    <span class="badge badge-adopcion">
+                        En adopción
+                    </span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Alertas -->
+        <section class="demo-section">
+            <h2>4. Alertas y niveles de urgencia</h2>
+
+            <p>Urgencia de los casos:</p>
+
+            <span class="badge badge-alta">Alta</span>
+            <span class="badge badge-media">Media</span>
+            <span class="badge badge-baja">Baja</span>
+
+            <p>Estados de los animales:</p>
+
+            <span class="badge badge-rescatado">Rescatado</span>
+            <span class="badge badge-tratamiento">En tratamiento</span>
+            <span class="badge badge-adopcion">En adopción</span>
+        </section>
+
+    </main>
+
+</body>
+</html>
