@@ -302,3 +302,198 @@ body {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* 10. LAYOUT DEL SISTEMA */
+
+/* Encabezado */
+.site-header {
+    background-color: var(--color-primario);
+    color: white;
+    padding: 30px 15px;
+}
+
+.site-header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.site-header p {
+    margin-bottom: 0;
+}
+
+/* Barra de navegación */
+.main-nav {
+    background-color: var(--color-texto);
+    padding: 12px 20px;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: #93C5FD;
+}
+
+/* Secciones del Dashboard */
+.dashboard-section {
+    margin-bottom: 30px;
+}
+
+.dashboard-section > h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+/* Tarjetas de resumen */
+.dashboard-card {
+    text-align: center;
+}
+
+.dashboard-number {
+    font-size: 32px;
+    font-weight: bold;
+    color: var(--color-primario);
+    margin: 8px 0;
+}
+
+/* Bienvenida */
+.welcome-section {
+    margin-bottom: 30px;
+}
+
+/* Pie de página */
+.site-footer {
+    background-color: var(--color-texto);
+    color: white;
+    padding: 20px 15px;
+}
+
+.site-footer p {
+    margin-bottom: 5px;
+}
+
+/* Adaptación para tablets y móviles */
+@media (max-width: 767px) {
+
+    .site-header h1 {
+        font-size: 23px;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .dashboard-section > h2 {
+        font-size: 20px;
+    }
+
+    .dashboard-card,
+    .dashboard-section .card {
+        width: 100%;
+    }
+}
+
+/* Adaptación para celulares pequeños */
+@media (max-width: 480px) {
+
+    .site-header {
+        padding: 22px 12px;
+    }
+
+    .site-header h1 {
+        font-size: 20px;
+    }
+
+    .dashboard-number {
+        font-size: 28px;
+    }
+
+    .main-nav {
+        padding: 15px;
+    }
+}
+
+
+/* FORMULARIO DE REGISTRO */
+
+.form-section {
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-borde);
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+.form-section legend {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.form-actions .btn {
+    min-width: 150px;
+}
+
+/* Adaptación para móviles */
+@media (max-width: 767px) {
+
+    .form-section {
+        padding: 15px;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions .btn {
+        width: 100%;
+    }
+}
+
+
+/* TABLA DE RESCATES */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+/* Imagen de rescates */
+.rescue-image {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 10px auto;
+}
